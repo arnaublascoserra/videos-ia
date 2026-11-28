@@ -6,7 +6,7 @@ P1 REP5_clipP1 0,0–2,9 → 0,0–2,9   VO «Probando productos para las bolsas
 P2 REP5_clipP2 0,0–2,7 → 2,9–5,6   VO «Contorno de ojos.»
 P3 REP5_clipP3 0,0–2,6 → 5,6–8,2   VO «Crema.»
 P4 REP5_clipP4 0,0–3,1 → 8,2–11,3  VO «Sérum.»
-P5 REP5_clipP5 0,0–4,7 → 11,3–16,0 VO «Relaxinglasses: luz roja más electroestimulación.»
+P5 VÍDEO de REP5_clipP5 0,0–4,7 + AUDIO de REP5_clipP5_v2 0,0–4,7 → 11,3–16,0  VO «Nuestras gafas con luz roja y electroestimulación.»
 P6 REP5_clipP6_v2 0,0–3,2 → 16,0–19,2 VO «Comenta LUZROJA y te mando la información.»
 
 TEXTOS (como el original)
