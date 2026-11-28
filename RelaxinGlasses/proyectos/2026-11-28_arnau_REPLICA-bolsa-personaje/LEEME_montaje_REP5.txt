@@ -1,0 +1,16 @@
+REP5 – Réplica "bolsa personaje" (Aurevix) con avatar C · SOLO ORGÁNICO, NO ANUNCIOS (la bolsa desaparece = promesa de resultado)
+Borrador 480p con voz en off IA (seedance). Total 19,2 s, cortes secos con los tiempos del original.
+
+TRAMOS (clip · inicio–fin dentro del clip → posición en el montaje)
+P1 REP5_clipP1 0,0–2,9 → 0,0–2,9   VO «Probando productos para las bolsas.»
+P2 REP5_clipP2 0,0–2,7 → 2,9–5,6   VO «Contorno de ojos.»
+P3 REP5_clipP3 0,0–2,6 → 5,6–8,2   VO «Crema.»
+P4 REP5_clipP4 0,0–3,1 → 8,2–11,3  VO «Sérum.»
+P5 REP5_clipP5 0,0–4,7 → 11,3–16,0 VO «Relaxinglasses: luz roja más electroestimulación.»
+P6 REP5_clipP6 0,4–3,6 → 16,0–19,2 VO «Comenta LUZROJA y te mando la información.»
+
+TEXTOS (como el original)
+0–16,0 arriba fijo: «Probando productos para las bolsas»
+2,9–5,6 abajo: «Contorno de ojos» · 5,6–8,2: «Crema» · 8,2–11,3: «Sérum»
+11,3–16,0 abajo: «Relaxinglasses» + debajo «luz roja + electroestimulación»
+16,0–19,2 centro: «Comenta LUZROJA» (caja rosa) · desde 17,0: «y te mando la información»
