@@ -3,10 +3,10 @@ Final con la risa y las ojeras algo suavizadas → solo orgánico, no anuncios.
 
 Plano | Montaje (s) | Clip | Segundos del clip
 c1      | 0,00–2,43  | REP4_c1_encender.mp4               | 0,00–2,43 (la luz se enciende ~1,0 s)
-c2      | 2,43–4,37  | REP4_c2_ojera.mp4                  | 1,40–3,34 (ya señalando; antes cierra los ojos)
-c3      | 4,37–5,97  | REP4_c3_ponerse.mp4                | 0,50–2,10
+c2      | 2,43–4,37  | REP4_c2_dedo.mp4                   | 1,10–3,04 (dedo presionando la ojera, plano cerrado)
+c3      | 4,37–5,97  | REP4_c3_ponerse.mp4                | 0,80–2,40
 c4a+c4b | 5,97–7,93  | REP4_c4_producto_acercamiento.mp4  | entero
-c5      | 7,93–10,00 | REP4_c5_risa.mp4                   | 1,20–3,27
+c5      | 7,93–10,00 | REP4_c5_sonrisa.mp4                | 1,20–3,27 (sonrisa; se toca la mejilla ~9,3 s)
 
 Textos (iguales que el hombre):
 0–4,3 «Mira lo que hago con mis OJERAS 😲»
