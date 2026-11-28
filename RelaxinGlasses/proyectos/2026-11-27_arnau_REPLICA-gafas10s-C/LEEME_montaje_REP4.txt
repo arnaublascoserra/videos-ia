@@ -1,8 +1,8 @@
-RÉPLICA «gafas 10 s» con avatar C (52, salón) — 27-11-2026. Copia exacta del vídeo del hombre (2026-11-22_replica_gafas10s_ES.mp4).
+RÉPLICA «gafas 10 s» con avatar C (52, salón) — 27-11-2026. Copia exacta del vídeo del hombre PUBLICADO (repo RelaxinGlasses/publicados/2026-11-22_replica_gafas10s_ES_PUBLICADO.mp4).
 Final con la risa y las ojeras algo suavizadas → solo orgánico, no anuncios.
 
 Plano | Montaje (s) | Clip | Segundos del clip
-c1      | 0,00–2,43  | REP4_c1_encender.mp4               | 0,00–2,43 (la luz se enciende ~1,0 s)
+c1      | 0,00–2,43  | REP4_c1_pulsa.mp4                  | 0,00–2,43 (presiona el lateral de la banda; luz ~0,9 s)
 c2      | 2,43–4,37  | REP4_c2_dedo.mp4                   | 1,10–3,04 (dedo presionando la ojera, plano cerrado)
 c3      | 4,37–5,97  | REP4_c3_ponerse.mp4                | 0,80–2,40
 c4a+c4b | 5,97–7,93  | REP4_c4_producto_acercamiento.mp4  | entero
