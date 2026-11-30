@@ -1,0 +1,18 @@
+REP6 – Bolsa melocotón con REMEDIOS caseros (variante de REP5) · avatar C · SOLO ORGÁNICO, NO ANUNCIOS (la bolsa desaparece = promesa de resultado)
+Montaje final ACELERADO ×1,5 (imagen + voz, tono conservado): REP6_borrador_montaje_v1_x1.5_sin_texto.mp4 · 12,0 s · 480p
+(La versión x1.0 es solo de referencia.)
+
+TRAMOS (montaje a velocidad normal → posición en el vídeo ×1,5)
+Entrada  REP5_clipP1 0,0–2,0            → 0,00–1,33   VO «Probando productos para las bolsas.»
+Parches  REP6_clipR1_parches 0,6–2,8    → 1,33–2,80   VO «Parches.»
+Cuchara  REP6_clipR2_cuchara 1,0–3,2    → 2,80–4,27   VO «Cuchara fría.»
+Pepino   REP6_clipR3_pepino 0,9–3,1     → 4,27–5,73   VO «Pepino.»
+Gel frío REP6_clipR4_gel 0,0–2,2        → 5,73–7,20   VO «Gel frío.»
+Gafas    VÍDEO REP5_clipP5 + AUDIO REP5_clipP5_v2, 0,0–4,3 → 7,20–10,07  VO «Nuestras gafas con luz roja y electroestimulación.»
+CTA      REP5_clipP6_v2 0,0–2,95        → 10,07–12,03 VO «Comenta LUZROJA y te mando la información.»
+
+TEXTOS (poner sobre el vídeo YA acelerado; aparecer de golpe, sin animación)
+0,00–7,20 arriba fijo: «Probando productos para las bolsas»
+abajo: 1,33–2,80 «Parches» · 2,80–4,27 «Cuchara fría» · 4,27–5,73 «Pepino» · 5,73–7,20 «Gel frío»
+7,20–10,07 abajo: «Relaxinglasses» + debajo «luz roja + electroestimulación»
+10,07–12,03 centro: «Comenta LUZROJA» (caja rosa) · desde 10,7: «y te mando la información»
