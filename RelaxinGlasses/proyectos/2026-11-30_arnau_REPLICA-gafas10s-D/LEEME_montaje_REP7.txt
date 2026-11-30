@@ -1,0 +1,17 @@
+REP7 – Réplica «gafas 10 s» del vídeo del HOMBRE publicado (22-11) con avatar D (hombre 55, bolsas, cocina) · 30-11-2026
+SOLO ORGÁNICO, NO ANUNCIOS (el último plano muestra las bolsas rebajadas = promesa de resultado; para anuncios, cortar el último plano)
+Montaje sin audio (música y textos los pone el editor). Versión normal 10 s y versión ×1,5 (6,8 s).
+
+TRAMOS (velocidad normal → montaje)
+c1 REP7_c1_480p 0,0–2,4            → 0,0–2,4   gafas puestas, dedo en la banda, se encienden
+c2 REP7_c2_480p 0,5–2,4            → 2,4–4,3   presiona la bolsa con el dedo
+c3 REP7_c3_480p 1,0–2,6            → 4,3–5,9   se pone y ajusta las gafas
+c4a REP1_c4a_apagadas 1,5–2,1      → 5,9–6,5   (clip del hombre reutilizado: gafas en manos, pared blanca)
+c4b REP1_c4b_encendidas 2,0–3,3    → 6,5–7,8   (clip del hombre reutilizado: se encienden)
+c5 REP7_c5_480p 1,0–3,2            → 7,8–10,0  sonrisa, mano en la mejilla, bolsas rebajadas
+
+TEXTOS (igual que el hombre; en la versión ×1,5 dividir los tiempos entre 1,5)
+0–4,3 «Mira lo que hago con mis BOLSAS 😲»
+4,3–6,5 «Son unas gafas con luz roja y microcorrientes… pero 😉»
+6,5–7,8 «Espera ✋»
+7,8–10 «Comenta YO si también quieres unas 🔴» + rojo abajo «Más info en el perfil»
