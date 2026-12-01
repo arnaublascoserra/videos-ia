@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P12_lectura",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKQRYZK679603E6S2EPBBE"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKQRYZK679603E6S2EPBBE",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_4db61173de776b0c72267c8bbb41955d-0.jpg"
+}

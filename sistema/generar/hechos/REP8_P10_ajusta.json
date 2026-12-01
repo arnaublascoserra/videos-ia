@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P10_ajusta",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKN0B6YFZSXD12856J6Q1K"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKN0B6YFZSXD12856J6Q1K",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_eecfd9b3843cced560705e8b2df72ca7-0.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P8_perfil_luz",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RM1K3J9ABFNF6QQDNW37F0"
+   }
+  ]
+ },
+ "task_id": "task_01M8RM1K3J9ABFNF6QQDNW37F0",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_e36571c016ae5c33b8b4afdbf7de0b23-0.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P11_portatil",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKPCZD8ZXTK3EPCE07HYDY"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKPCZD8ZXTK3EPCE07HYDY",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_5148724a947afc36d7206c7fbc16016a-0.jpg"
+}

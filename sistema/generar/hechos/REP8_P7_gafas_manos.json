@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P7_gafas_manos",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKZMCGHNAV72CFVDH9Y6XY"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKZMCGHNAV72CFVDH9Y6XY",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_056ce45760a429132974a047e06d2666-0.jpg"
+}

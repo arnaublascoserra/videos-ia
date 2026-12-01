@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P13_caja",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKRS8Y24T1S91KGKX75J4N"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKRS8Y24T1S91KGKX75J4N",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_864071ccc8bb49cf8c637652bd2821a8-0.jpg"
+}

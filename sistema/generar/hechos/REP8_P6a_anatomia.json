@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P6a_anatomia",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RKYKNT27EAJ6YJ1Z3D1XVS"
+   }
+  ]
+ },
+ "task_id": "task_01M8RKYKNT27EAJ6YJ1Z3D1XVS",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_8112d878d4e006003c833e069cccc87f-0.jpg"
+}
