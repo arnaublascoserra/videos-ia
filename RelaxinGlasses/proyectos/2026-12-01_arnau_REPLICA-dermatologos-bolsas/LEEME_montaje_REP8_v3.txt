@@ -1,0 +1,19 @@
+REP8 v3 – «dermatólogos / bolsas» · 15 planos como el original · voz ElevenLabs «Estela – Conversacional peninsular» (Eleven v4, generación 1) · 39,9 s · 480p
+SOLO ORGÁNICO, NO ANUNCIOS. Debajo va solo la narración; el editor añade música baja.
+
+PLANO (clip) · MONTAJE → SUBTÍTULO
+01 c01_consulta     0,00–5,20   «¿Sabes por qué tantos dermatólogos no logran mejorar las bolsas debajo de los ojos?» (caja negra arriba)
+02 c02_tratamiento  5,20–6,90   «porque tratan la piel»
+03 c03_espejo       6,90–8,50   «no lo que hay debajo»
+04 c04_crema        8,50–9,66   «cremas»
+05 c05_serum        9,66–14,00  «contornos, sérums… y todos se quedan en la superficie»
+06a c06a_anatomia  14,00–15,66  «pero el verdadero problema»
+06b c06b_anatomia  15,66–22,40  «es la zona de debajo del ojo: cuando pierde firmeza, la grasa que sostenía empieza a salir hacia afuera»
+07 c07_gafasmanos  22,40–24,48  «por eso empecé con estas gafas»
+08 c08_perfil      24,48–25,92  «que combinan luz roja» (en rojo)
+09 c09a_electro    25,92–27,90  «y estimulación electromuscular» (en azul) · clip recortado más cerca
+10 c09b_ponerse    27,90–30,20  «dos tecnologías que se han estudiado»
+11 c09c_reaccion   30,20–33,90  «por su efecto en la firmeza de la piel y el tono de los músculos»
+12 c11b_portatil   33,90–35,85  «solo 10 minutos al día»
+13 c12b_lectura    35,85–36,90  «desde casa»
+14 c13_cierre      36,90–39,87  «Comenta BOLSAS y te mando la información»
