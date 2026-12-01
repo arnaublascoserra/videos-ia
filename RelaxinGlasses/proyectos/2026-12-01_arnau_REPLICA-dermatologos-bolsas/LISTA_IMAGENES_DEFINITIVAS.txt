@@ -1,0 +1,13 @@
+REP8_P1_consulta_bolsas
+REP8_P2_tratamiento
+REP8_P3_espejo
+REP8_P4_crema_bolsas
+REP8_P5_serum_bolsas
+REP8_P6a_anatomia_bolsas
+REP8_P6b_anatomia_bolsas
+REP8_P7_gafas_manos_v2
+REP8_P8_perfil_on
+REP8_P10_ajusta_REP4
+REP8_P11_portatil_on
+REP8_P12_lectura_on
+REP8_P13_cierre_vertical
