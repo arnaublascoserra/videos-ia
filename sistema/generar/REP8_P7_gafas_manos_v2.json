@@ -1,0 +1,14 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face and identity). She is in a bright minimalist living room wearing a beige knit top, holding the white under-eye glasses with both hands in front of her chest, looking down at them with a soft smile. Images 2 and 3 show the REAL product: copy the glasses exactly, a slim matte white band that sits under the eyes with thin white temples, the same shape and proportions as in images 2 and 3, NOT goggles, NOT a full eye frame, nothing printed on it. Glasses switched off. Do not copy the box, the pedestal or the logo of image 3. Realistic vertical 9:16 smartphone UGC photo, natural skin texture, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujer47/hoja_personaje_con_ojeras_4k.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/frente_apagado.png",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/web/galeria/G1_pedestal.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}
