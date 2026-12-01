@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep image 1 exactly: the same woman, pose, face, light, background and framing. Add only a semi-transparent medical anatomy illustration overlaid on the skin of the side of her face that faces the camera, like a textbook anatomy plate blended onto her face: under her lower eyelid a rounded yellow lobular fat pad bulging slightly outwards, surrounded by a ring of pinkish-red muscle fibres around the eye (orbicularis oculi), and pale beige facial muscle fibres fanning across the cheek. The eye itself stays natural and visible, the illustration only covers the under-eye area and cheek. No labels, no arrows, no text. Realistic vertical 9:16 photo.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-12-01_arnau_REPLICA-dermatologos-bolsas/fotogramas/REP8_P6a_anatomia_bolsas.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep image 1 exactly: the same woman, face, pose, glasses shape, size and position, background, light and framing. Change only this: the glasses are now switched ON. Image 2 shows the real product switched on from the inside, only as a reference for the colour of the light: a soft warm red light glows from the INNER side of the band onto the skin directly UNDER the band (the under-eye area and the sides of the nose), like a gentle red halo on the skin. The glasses stay worn exactly as in image 1, the outer white side facing the camera. The glow stays BELOW the band; the eyes above the band are NOT red and stay natural. No text, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-12-01_arnau_REPLICA-dermatologos-bolsas/fotogramas/REP8_P12_lectura_off.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/encendido.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}
