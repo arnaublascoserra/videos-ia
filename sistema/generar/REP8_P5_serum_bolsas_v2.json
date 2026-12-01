@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep image 1 exactly: the same woman, face, identity, expression, pose, hands, clothes, background, light and framing. Change ONLY the skin under both eyes: remove the dark circles completely (the under-eye skin has the same natural tone as her cheeks, not dark, not grey, not purple) and give her soft, natural PUFFY UNDER-EYE BAGS: gently swollen pouches of skin under both lower eyelids, shown only by their volume and soft natural light on top, blending smoothly and gradually into the cheek. NO dark line, NO outline, NO drawn crease, NO crescent shape, NO hard edges. The same on both sides. Realistic like a real photo of a woman in her fifties in the morning. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no text, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-12-01_arnau_REPLICA-dermatologos-bolsas/fotogramas/REP8_P5_serum.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}
