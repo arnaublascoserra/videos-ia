@@ -1,0 +1,19 @@
+REP8 – Réplica «dermatólogos / bolsas» (Aurevix) · V1 «como el original» · 01-12-2026
+SOLO ORGÁNICO, NO ANUNCIOS (explicación de la grasa no respaldada por estudios).
+Voz en off femenina generada en cada clip (seedance). 35,2 s · 480p · sin textos.
+
+TRAMOS (clip inicio–fin → montaje)  ·  SUBTÍTULOS (= voz en off)
+01 c01_consulta 0,0–4,9 → 0,0–4,9      «¿Sabes por qué tantos dermatólogos no logran mejorar las bolsas debajo de los ojos?» (gancho, caja negra arriba como el original)
+02 c02_tratamiento 2,5–3,9 → 4,9–6,3   «porque tratan la piel»
+03 c03_espejo 0,0–1,1 → 6,3–7,4        «no lo que hay debajo»
+04 c04_crema 2,6–4,0 → 7,4–8,8         «cremas»
+05 c05_serum 0,1–3,7 → 8,8–12,4        «contornos, sérums… y todos se quedan en la superficie»
+06a c06a_anatomia 2,5–4,0 → 12,4–13,9  «pero el verdadero problema»
+06b c06b_anatomia 0,0–5,0 → 13,9–18,9  «es la zona de debajo del ojo: cuando pierde firmeza, la grasa que sostenía empieza a salir hacia afuera» (+ etiquetas «GRASA», «MÚSCULO ORBICULAR» opcional)
+07 c07_gafasmanos 2,1–3,8 → 18,9–20,6  «por eso empecé con estas gafas»
+08 c08_perfil 0,6–4,5 → 20,6–24,5      «que combinan luz roja y estimulación electromuscular»
+10 c10_ajusta 0,0–5,0 → 24,5–29,5      «dos tecnologías que se han estudiado por su efecto en la firmeza de la piel y el tono de los músculos»
+11 c11_portatil 0,3–1,8 → 29,5–31,0    «solo 10 minutos al día»
+12 c12_lectura 0,5–1,7 → 31,0–32,2     —
+13 c13_cierre 0,0–3,0 → 32,2–35,2      «Comenta BOLSAS y te mando la información»
+Música: cada clip trae su música de fondo; el editor puede bajarla y poner una pista única debajo de la voz.
