@@ -1,0 +1,19 @@
+REP8 v2 – Réplica «dermatólogos / bolsas» · 15 planos como el original · voz única (texto a voz APIMart gpt-4o-mini-tts, voz «coral», ×1,3) · 39,9 s · 480p
+SOLO ORGÁNICO, NO ANUNCIOS. Clips sin audio propio: debajo va solo la narración; el editor añade la música.
+
+PLANO (clip, montaje) → SUBTÍTULO
+01 c01_consulta 0,00–4,91        «¿Sabes por qué tantos dermatólogos no logran mejorar las bolsas debajo de los ojos?» (caja negra arriba)
+02 c02_tratamiento 4,91–6,43     «porque tratan la piel»
+03 c03_espejo 6,43–8,36          «no lo que hay debajo»
+04 c04_crema 8,36–9,54           «cremas»
+05 c05_serum 9,54–13,41          «contornos, sérums… y todos se quedan en la superficie»
+06a c06a_anatomia 13,41–15,32    «pero el verdadero problema»
+06b c06b_anatomia 15,32–21,70    «es la zona de debajo del ojo: cuando pierde firmeza, la grasa que sostenía empieza a salir hacia afuera»
+07 c07_gafasmanos 21,70–23,70    «por eso empecé con estas gafas»
+08 c08_perfil 23,70–25,37        «que combinan luz roja» (luz roja en rojo)
+09 c09a_electro 25,37–27,58      «y estimulación electromuscular» (en azul)
+10 c09b_ponerse 27,58–30,14      «dos tecnologías que se han estudiado»
+11 c09c_reaccion 30,14–34,14     «por su efecto en la firmeza de la piel y el tono de los músculos»
+12 c11b_portatil 34,14–35,90     «solo 10 minutos al día»
+13 c12b_lectura 35,90–36,82      «desde casa»
+14 c13_cierre 36,82–39,87        «Comenta BOLSAS y te mando la información»
