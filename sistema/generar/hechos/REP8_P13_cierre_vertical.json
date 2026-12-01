@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P13_cierre_vertical",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RMZHDF7B6KZYZFXA5TBWMZ"
+   }
+  ]
+ },
+ "task_id": "task_01M8RMZHDF7B6KZYZFXA5TBWMZ",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_c598f3298400f05483f103cb6161049d-0.jpg"
+}

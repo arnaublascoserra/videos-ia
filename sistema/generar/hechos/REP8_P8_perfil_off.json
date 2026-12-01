@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P8_perfil_off",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RN4KJEV7XE04G3E44X0YBJ"
+   }
+  ]
+ },
+ "task_id": "task_01M8RN4KJEV7XE04G3E44X0YBJ",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_0af6fc5f2eb0bf94d8cb41d581b9d09e-0.jpg"
+}

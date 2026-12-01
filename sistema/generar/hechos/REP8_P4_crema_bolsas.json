@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P4_crema_bolsas",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RN1JZ3ZENJPHKZ24Y1FNYH"
+   }
+  ]
+ },
+ "task_id": "task_01M8RN1JZ3ZENJPHKZ24Y1FNYH",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_43e4877d5ad51f6a10702e89084cbb07-0.jpg"
+}

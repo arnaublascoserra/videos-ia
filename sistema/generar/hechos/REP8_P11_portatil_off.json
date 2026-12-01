@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P11_portatil_off",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RMX6X5JM9TJP3X9CNWAEHG"
+   }
+  ]
+ },
+ "task_id": "task_01M8RMX6X5JM9TJP3X9CNWAEHG",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_b4d3bb9baaac07079ff01109c1503a08-0.jpg"
+}

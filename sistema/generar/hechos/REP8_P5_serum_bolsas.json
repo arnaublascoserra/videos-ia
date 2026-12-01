@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P5_serum_bolsas",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RN2K9B3PH5H08ZPJQ5CTDE"
+   }
+  ]
+ },
+ "task_id": "task_01M8RN2K9B3PH5H08ZPJQ5CTDE",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_58f4f0b7f94bd1b607b2a9f8d11cc2d3-0.jpg"
+}
