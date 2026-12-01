@@ -1,0 +1,18 @@
+{
+ "nombre": "REP8_P6b_anatomia_bolsas",
+ "tipo": "imagen",
+ "envio": {
+  "code": 200,
+  "data": [
+   {
+    "status": "submitted",
+    "task_id": "task_01M8RNBCVDZYF47T0R8PCMN0TF"
+   }
+  ]
+ },
+ "task_id": "task_01M8RNBCVDZYF47T0R8PCMN0TF",
+ "estado": "completed",
+ "coste_creditos": 0.14,
+ "detalle": null,
+ "url": "https://getapib.org/f/images/aiimg_a6a308f466632c4166513057f4c81170-0.jpg"
+}
