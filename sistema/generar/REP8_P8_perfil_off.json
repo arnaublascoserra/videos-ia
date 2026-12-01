@@ -1,0 +1,14 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep image 1 exactly: the same woman, face, identity, pose, hands, clothes, background, light and framing. Replace ONLY the glasses she is wearing with the REAL product of image 2, worn CORRECTLY like in image 3: the outer white side of the band faces the camera, the band sits just BELOW the lower eyelashes covering only the under-eye area, the middle rests on the upper nose bridge, BOTH EYES COMPLETELY UNCOVERED and natural above the band, the thin white temples go to the ears. Glasses switched OFF, no red light anywhere. Image 2 is the real product: copy its shape, matte white plastic and proportions exactly. From image 3 copy ONLY how the glasses sit on the face; do NOT copy the man of image 3. She is seen in close side profile, so the glasses are seen from the side: the outer white band and one temple are visible, the metal plates are hidden against her skin. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no text, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-12-01_arnau_REPLICA-dermatologos-bolsas/fotogramas/REP8_P8_perfil_luz.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/frente_apagado.png",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-11-30_arnau_REPLICA-gafas10s-D/fotogramas/REP7_I1_v3_cerca.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

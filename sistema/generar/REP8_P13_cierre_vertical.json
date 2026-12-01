@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Recompose image 1 as a VERTICAL 9:16 product photo with the same scene, objects, colours and soft warm light: the round cream pedestal with the white glasses on top in the lower half, the white 'Eye Massager' box standing upright right behind it and slightly to the right, fully visible, the small vase of white flowers on the left and the cable in front. Keep the 'Relaxinglasses' logo on the front of the pedestal exactly as in image 1. Nothing printed on the glasses. Product photography, sharp, no extra text.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/web/galeria/G1_pedestal_logo.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}
