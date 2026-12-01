@@ -1,7 +1,7 @@
 """Genera imágenes y vídeos en APIMart desde GitHub Actions (sin depender del ordenador).
 
 Cada pedido es un JSON en sistema/generar/NOMBRE.json:
-  {"tipo": "imagen" | "video",
+  {"tipo": "imagen" | "video" | "tts",
    "body": { "model": "...", "prompt": "...", ... }}   # mismos parámetros que en el MCP
 El resultado se guarda en sistema/descargas/NOMBRE.(jpg|png|mp4) y el registro
 (task_id, coste, estado) en sistema/generar/hechos/NOMBRE.json.
@@ -50,6 +50,19 @@ for f in sorted(glob.glob("sistema/generar/*.json")):
         continue
     pedido = json.load(open(f, encoding="utf-8"))
     tipo, body = pedido["tipo"], pedido["body"]
+    if tipo == "tts":   # texto a voz (OpenAI-compatible): devuelve el audio directamente
+        req = urllib.request.Request(BASE + "/v1/audio/speech", method="POST",
+                                     data=json.dumps(body).encode(), headers=H)
+        log = {"nombre": nombre, "tipo": tipo}
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                ext = body.get("response_format", "mp3")
+                open(f"sistema/descargas/{nombre}.{ext}", "wb").write(r.read())
+                log["estado"] = "completed"
+        except urllib.error.HTTPError as e:
+            log.update(estado="error_envio", detalle=e.read().decode(errors="replace")[:2000])
+        json.dump(log, open(log_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(nombre, log["estado"]); continue
     path = "/v1/images/generations" if tipo == "imagen" else "/v1/videos/generations"
     resp = call("POST", path, body, {"Idempotency-Key": f"vi-{nombre}"})
     tid = task_id_of(resp) if "http_error" not in resp else None

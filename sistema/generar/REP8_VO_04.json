@@ -1,0 +1,10 @@
+{
+ "tipo": "tts",
+ "body": {
+  "model": "gpt-4o-mini-tts",
+  "input": "Cremas,",
+  "voice": "coral",
+  "instructions": "Voz femenina de una mujer española de unos 45 años. Español de España, acento peninsular castellano neutro (no latinoamericano). Tono cálido, cercano y tranquilo, como si contara algo a una amiga en un vídeo de TikTok. Ritmo natural, ni lento ni rápido. Pronuncia la z y la c con ceceo castellano normal.",
+  "response_format": "mp3"
+ }
+}
