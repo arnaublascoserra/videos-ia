@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep exactly the woman of image 1 (face, identity, blonde hair, her under-eye bags). In her bedroom she holds a plain unbranded amber dropper serum bottle and applies a drop under her eye, looking down, unconvinced. Medium close-up. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/proyectos/2026-11-25_arnau_REPLICA-gafas10s-mujer/fotogramas/REP3_B0_v3.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

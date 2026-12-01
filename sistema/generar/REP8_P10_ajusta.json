@@ -1,0 +1,13 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep exactly the woman of image 1 (face, identity, dark brown hair, cream sweater, her living room and light). She wears the white glasses of image 2 and adjusts them with both hands, fingertips holding the outer ends of the band next to her temples, looking at the camera with a calm closed-mouth smile. Glasses switched off. Medium shot selfie framing. Image 2 is the REAL product: copy these white under-eye glasses exactly (matte white plastic, same shape, proportions and thickness, small grey sensor details, nothing printed on the band), realistic size: the band sits just below the lower eyelashes over the under-eye area, the middle on the upper nose bridge, the eyes fully visible above it. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujerC_52/C_base.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/frente_apagado.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

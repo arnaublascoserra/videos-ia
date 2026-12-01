@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face, identity, long curly copper hair, freckles, her under-eye bags). In her bright bathroom in the morning she dabs white eye cream under her eye with her ring finger, holding a plain unbranded white cream jar in the other hand, looking at the camera, a bit sceptical. Close-up. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/pelirroja32/hoja_personaje_con_ojeras_4k.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

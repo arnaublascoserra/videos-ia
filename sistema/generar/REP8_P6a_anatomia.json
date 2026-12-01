@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep exactly the woman of image 1 (face, identity, age, dark brown shoulder-length hair, puffy under-eye bags, black sweater). Close-up portrait in three-quarter view, her face turned slightly to the left of the frame, eyes looking into the distance, neutral calm expression, soft diffused light, plain light background. The under-eye bags are clearly visible. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujerC_52/C_base.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

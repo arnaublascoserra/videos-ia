@@ -1,0 +1,13 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face and identity). She sits cross-legged on a light sofa in a cosy white knit sweater reading a paperback book while wearing the white glasses of image 2 switched ON with a soft red glow under the band. A framed art print and flowers behind her. Medium shot. Image 2 is the REAL product: copy these white under-eye glasses exactly (matte white plastic, same shape, proportions and thickness, small grey sensor details, nothing printed on the band), realistic size: the band sits just below the lower eyelashes over the under-eye area, the middle on the upper nose bridge, the eyes fully visible above it. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujer47/hoja_personaje_con_ojeras_4k.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/encendido.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

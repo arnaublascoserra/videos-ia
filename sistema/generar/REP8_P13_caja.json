@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Product photo in a home setting: a plain white cardboard box with NO logo and NO text, lid open, on a light marble table; the white under-eye glasses of image 1 rest on top of the open box, switched off. To the right of the box stands a small plain white display pedestal with a smooth empty front face (left blank for a logo). Dried pampas grass in a vase behind, soft window light with leaf shadows on the wall. Image 1 is the REAL product: copy the glasses exactly (matte white, same shape, proportions, grey sensor details, nothing printed). Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/encendido.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

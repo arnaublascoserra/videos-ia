@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face, identity, short natural afro, dark skin, her puffy under-eye bags). She stands in front of her bathroom mirror, seen over her shoulder with her reflection visible, pressing the puffy bag under one eye with two fingertips, fed-up tired expression. Toiletries on the shelf, soft bathroom light. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/negra40/variante_A.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

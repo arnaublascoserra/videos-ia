@@ -1,0 +1,13 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face and identity). She is in a bright minimalist living room wearing a beige knit top, holding the white glasses of image 2 with both hands in front of her chest, looking down at them with a soft smile. Image 2 is the REAL product: copy the glasses exactly (matte white, same shape and proportions, grey sensor details, nothing printed). Glasses switched off. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujer47/hoja_personaje_con_ojeras_4k.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/frente_apagado.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

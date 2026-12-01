@@ -1,0 +1,12 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Keep exactly the woman of image 1 (face, identity, age, dark brown shoulder-length hair, puffy under-eye bags). She sits in a dermatology consultation room, a computer monitor and a desk behind her, wearing a black sweater, looking slightly sideways and worried. On the left edge of the frame only the shoulder and arm of a doctor in a white coat are visible, seen from behind, NO face visible, no name badge; his index finger points at the puffy bag under her eye without touching it. Medium shot. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/mujerC_52/C_base.jpg"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}

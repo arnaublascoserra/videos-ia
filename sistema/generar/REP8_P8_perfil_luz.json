@@ -1,0 +1,13 @@
+{
+ "tipo": "imagen",
+ "body": {
+  "model": "gemini-3.1-flash-image-preview",
+  "prompt": "Use the woman of image 1 (same face and identity, copper hair, freckles). Extreme close-up in side profile: she wears the white under-eye glasses of image 2, switched ON, warm red light glowing from inside the band onto the skin under her eye; the eye itself is NOT red. Flowers blurred in the background. Image 2 is the REAL product: copy these white under-eye glasses exactly (matte white plastic, same shape, proportions and thickness, small grey sensor details, nothing printed on the band), realistic size: the band sits just below the lower eyelashes over the under-eye area, the middle on the upper nose bridge, the eyes fully visible above it. Realistic vertical 9:16 smartphone UGC photo, natural skin texture with pores, no retouching, no text, no captions, no logos, no brand names.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/avatares/pelirroja32/hoja_personaje_con_ojeras_4k.jpg",
+   "https://raw.githubusercontent.com/arnaublascoserra/videos-ia/main/RelaxinGlasses/productos/kit/encendido.png"
+  ],
+  "size": "9:16",
+  "resolution": "2K"
+ }
+}
