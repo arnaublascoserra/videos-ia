@@ -1,9 +1,10 @@
-REP10 – Gancho 1 «Si te levantas con bolsas, es porque…» · avatar C · voz ElevenLabs Estela (gen. 1) · 22,7 s · 480p
+REP10 – Gancho 1 «Si te levantas con bolsas, es porque…» · avatar C · voz ElevenLabs Estela (gen. 1) · 22,7 s · 480p · v2 (plano de gafas recortado)
 Orgánico y posiblemente anuncios (sin promesa de resultado). Debajo solo la voz; el editor añade música baja.
 
 PLANO (clip) · MONTAJE → SUBTÍTULO / TEXTO
 1 c1_bano 0,0–2,3       «Si te levantas con bolsas en los ojos,»  +  TEXTO GANCHO arriba: «Si te levantas con bolsas, es por esto 👇»
 2 c2_ojo 2,3–8,0 (×0,7) «es porque durante la noche se acumula líquido debajo del ojo, y ahí la circulación es muy lenta»  +  «líquido + circulación lenta»
 3 c3_cocina 8,0–10,8    «Por eso por la mañana están peor»
-4 c4_gafas 10,8–17,6 (×0,74) «Yo por las mañanas uso estas: luz roja y microcorrientes que ayudan a activar la circulación de la zona»  +  «luz roja + microcorrientes»
-5 c5_cafe 17,6–22,7 (×0,8) «Diez minutos mientras desayuno. Comenta BOLSAS y te digo cuáles son»  +  «Comenta BOLSAS 🔴»
+4 c4_gafas 0,3–4,1 → 10,8–14,6  «Yo por las mañanas uso estas: luz roja y microcorrientes…»  +  «luz roja + microcorrientes»
+5 c5_cafe (×0,8) → 14,6–19,6  «…que ayudan a activar la circulación de la zona. Diez minutos mientras desayuno»
+6 c4_gafas 3,0–5,0 (×0,65) → 19,6–22,7  «Comenta BOLSAS y te digo cuáles son»  +  «Comenta BOLSAS 🔴»
