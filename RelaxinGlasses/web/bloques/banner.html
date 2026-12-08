@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;src:url(file:///usr/share/fonts/truetype/google-fonts/Poppins-Regular.ttf);font-weight:400}
+@font-face{font-family:P;src:url(file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:P;src:url(file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#d8c4b0;--ink:#2e2119;--br:#93522c;--soft:#4a3a2e}
+body{width:1600px;height:940px;background:var(--bg);font-family:P;color:var(--ink);position:relative;overflow:hidden}
+.photo{position:absolute;left:50%;top:290px;width:980px;transform:translateX(-50%);
+ -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 55%,#000 70%,transparent 100%)}
+h1{position:absolute;top:58px;width:100%;text-align:center;font-weight:700;font-size:62px;line-height:1;letter-spacing:-1px;display:flex;justify-content:center;align-items:center;gap:22px}
+h1 img{height:66px;margin-top:8px}
+h2{position:absolute;top:150px;width:100%;text-align:center;font-weight:700;font-size:62px;letter-spacing:-1px}
+h2 span,.t b{color:var(--br)}
+.blk{position:absolute;width:390px}
+.l{left:110px}.r{right:110px;text-align:right}
+.top{top:300px}.bot{top:610px}
+.ic{width:64px;height:64px;margin-bottom:18px;display:inline-block}
+.t{font-weight:600;font-weight:700;font-size:27px;line-height:1.38}
+.t b{font-weight:700}
+.line{position:relative;height:2px;background:var(--br);width:320px;margin:24px 0 22px}
+.r .line{margin-left:auto}
+.line:before,.line:after{content:"";position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--br)}
+.line:before{left:-6px}.line:after{right:-6px}
+.s{font-size:21px;line-height:1.5;color:var(--soft)}
+svg{stroke:var(--br);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body>
+<img class="photo" src="foto.jpg">
+<h1><span>¿Por qué usar</span><img src="wordmark.png"><span>?</span></h1>
+<h2>Descubre sus <span>beneficios</span></h2>
+
+<div class="blk l top">
+ <svg class="ic" viewBox="0 0 64 64"><circle cx="32" cy="32" r="11"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M15 49l6-6M43 21l6-6"/></svg>
+ <div class="t"><b>Luz roja</b><br>justo bajo los ojos</div>
+ <div class="line"></div>
+ <div class="s">Trabaja la zona donde<br>tu crema no llega.</div>
+</div>
+
+<div class="blk r top">
+ <svg class="ic" viewBox="0 0 64 64"><path d="M36 6L16 36h14l-4 22 22-32H34l2-20z"/></svg>
+ <div class="t"><b>Microcorrientes</b><br>suaves</div>
+ <div class="line"></div>
+ <div class="s">Estimulan la zona de la ojera<br>mientras descansas.</div>
+</div>
+
+<div class="blk l bot">
+ <svg class="ic" viewBox="0 0 64 64"><path d="M50 26A19 19 0 0 0 15 20"/><path d="M15 10v10h10"/><path d="M14 38a19 19 0 0 0 35 6"/><path d="M49 54V44H39"/></svg>
+ <div class="t">Ayuda a<br><b>activar la circulación</b></div>
+ <div class="line"></div>
+ <div class="s">En la zona donde se<br>acumula el líquido.</div>
+</div>
+
+<div class="blk r bot">
+ <svg class="ic" viewBox="0 0 64 64"><circle cx="32" cy="34" r="22"/><path d="M32 22v12l8 6M26 6h12"/></svg>
+ <div class="t"><b>10 minutos</b><br>al día</div>
+ <div class="line"></div>
+ <div class="s">Mientras desayunas,<br>lees o ves una serie.</div>
+</div>
+</body></html>
